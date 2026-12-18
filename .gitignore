@@ -1,40 +1,19 @@
 
-# Flutter / Dart
-.dart_tool/
-.packages
-.pub-cache/
-.pub/
-build/
-.flutter-plugins
-.flutter-plugins-dependencies
-.metadata
-
-# Android
-android/.gradle/
-android/local.properties
-android/key.properties
-android/app/debug/
-android/app/profile/
-android/app/release/
-
-# IDE
-.idea/
-.vscode/
-*.iml
-
-# Logs
-*.log
+# Dependencies
+node_modules/
 
 # Environment
 .env
 .env.*
 !.env.example
-.node_modules
 
+# Logs
+*.log
+npm-debug.log*
 
-# OS
-.DS_Store
-Thumbs.db
+# Upload
+uploads/
 
-# Testing
-coverage/
+# IDE
+.vscode/
+.idea/
